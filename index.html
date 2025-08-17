@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body id="theBody">
+    <!-- OMID: inline javascript -->
+     <button onclick="dark()">dark</button>
+          <button onclick="lite()">lite</button>
+
+    <button onclick="sayYes()" id="okbtn">ok</button>
+    <script  >
+        let btn=document.getElementById("okbtn");
+        function sayYes() {
+                   btn.innerText="yes";
+                   btn.style.backgroundColor="red";
+                   btn.style.color="#f2f2f2";
+
+        }
+        function dark() {
+            document.getElementById("theBody").style.backgroundColor="black";
+        }
+        function lite() {
+                        document.getElementById("theBody").style.backgroundColor="#fff";
+
+        }
+    </script>
+</body>
+
+</html>
